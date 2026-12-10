@@ -121,9 +121,9 @@ class MelanomaRiskAssessmentTool:
             ratio = round((risk * 0.01) * 1000)
             regionKey = ""
             for key, value in list(MratConstants.RegionIndex.items()):
-                if value is region:
+                if value == region:
                     regionKey = key
-                    if value is not 1:
+                    if value != 1:
                         regionKey = regionKey + "ern"
 
             results={}
