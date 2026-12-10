@@ -8,18 +8,16 @@ RUN dnf -y update \
     libffi-devel \
     make \
     openssl-devel \
-    python3 \
-    python3-devel \    
-    python3-pip \
-    python3-setuptools \
-    python3-wheel \
+    python3.13 \
+    python3.13-devel \    
+    python3.13-pip \
  && dnf clean all
 
 RUN mkdir -p /app/server /app/client
 
 COPY colorectalcancerrisk/server/requirements.txt /app/server/requirements.txt
 
-RUN pip3 install -r /app/server/requirements.txt
+RUN python3.13 -m pip install -r /app/server/requirements.txt
 
 COPY colorectalcancerrisk/server /app/server
 
