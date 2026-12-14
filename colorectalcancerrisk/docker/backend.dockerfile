@@ -17,7 +17,11 @@ RUN mkdir -p /app/server /app/client
 
 COPY colorectalcancerrisk/server/requirements.txt /app/server/requirements.txt
 
-RUN python3.13 -m pip install -r /app/server/requirements.txt
+RUN python3.13 -m pip install --no-cache-dir --upgrade --ignore-installed pip wheel \
+ && python3.13 -m pip install --no-cache-dir -r /app/server/requirements.txt \
+ && python3.13 -m pip uninstall -y pip \
+ && dnf -y remove python3.13-pip \
+ && dnf clean all
 
 COPY colorectalcancerrisk/server /app/server
 
