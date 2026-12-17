@@ -55,13 +55,70 @@ jobs:
 
       - name: Write summary
         if: always()
-        run: python "$GITHUB_WORKSPACE/.github/scripts/backend_test_summary.py" "${{ matrix.app }}" reports/junit.xml reports/coverage.xml >> "$GITHUB_STEP_SUMMARY"
+        run: python "$GITHUB_WORKSPACE/.github/scripts/test_summary.py" "${{ matrix.app }} backend" reports/junit.xml reports/coverage.xml >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload reports
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.app }}-backend-reports
+          path: ${{ matrix.app }}/reports/
+          if-no-files-found: warn
+          retention-days: 14
+
+  frontend:
+    name: ${{ matrix.app }} front end
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        # One entry per app folder that has a playwright.config.js
+        app: [bcrisktool]
+    defaults:
+      run:
+        working-directory: ${{ matrix.app }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      # The browser tests run against the app's own development server
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: ${{ matrix.app }}/server/requirements-test.txt
+
+      - name: Install the app's dependencies
+        run: python -m pip install -r server/requirements-test.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: ${{ matrix.app }}/package-lock.json
+
+      - name: Install test dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run browser tests with coverage
+        run: npx playwright test
+
+      - name: Write summary
+        if: always()
+        run: python "$GITHUB_WORKSPACE/.github/scripts/test_summary.py" "${{ matrix.app }} front end" reports/e2e-junit.xml reports/e2e-coverage/coverage-summary.json >> "$GITHUB_STEP_SUMMARY"
+
+      # The HTML report, the coverage report, and traces and screenshots of failed tests
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.app }}-frontend-reports
           path: ${{ matrix.app }}/reports/
           if-no-files-found: warn
           retention-days: 14

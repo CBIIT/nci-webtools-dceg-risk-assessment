@@ -1,10 +1,14 @@
-"""Write a short Markdown summary of a backend test run.
+"""Write a short Markdown summary of a test run.
 
-Reads the JUnit and coverage XML files that pytest wrote and prints a summary
+Reads the JUnit file and the coverage file a test run wrote and prints a summary
 for the GitHub Actions run page (the workflow appends it to GITHUB_STEP_SUMMARY).
 
-    python backend_test_summary.py <app name> <junit.xml> <coverage.xml>
+    python test_summary.py "<title>" <junit.xml> <coverage file>
+
+The coverage file is either the XML report from pytest-cov (backend) or the
+coverage-summary.json from the browser tests (front end).
 """
+import json
 import pathlib
 import sys
 import xml.etree.ElementTree as ET
@@ -40,21 +44,40 @@ def tests_section(junit_path):
 def coverage_section(coverage_path):
     if not coverage_path.exists():
         return ["No coverage report was written; see the job log."]
-    root = ET.parse(coverage_path).getroot()
+    if coverage_path.suffix == ".json":
+        return browser_coverage(json.loads(coverage_path.read_text()))
+    return python_coverage(ET.parse(coverage_path).getroot())
+
+
+def python_coverage(root):
+    def rate(element, attribute):
+        return f"{float(element.get(attribute, 0)) * 100:.1f}%"
+
     lines = ["| File | Lines | Branches |", "|---|---|---|"]
     for file in sorted(root.iter("class"), key=lambda item: item.get("filename")):
-        lines.append(f"| `{file.get('filename')}` | {percent(file, 'line-rate')} | {percent(file, 'branch-rate')} |")
-    lines.append(f"| **All files** | **{percent(root, 'line-rate')}** | **{percent(root, 'branch-rate')}** |")
+        lines.append(f"| `{file.get('filename')}` | {rate(file, 'line-rate')} | {rate(file, 'branch-rate')} |")
+    lines.append(f"| **All files** | **{rate(root, 'line-rate')}** | **{rate(root, 'branch-rate')}** |")
     return lines
 
 
-def percent(element, attribute):
-    return f"{float(element.get(attribute, 0)) * 100:.1f}%"
+def browser_coverage(summary):
+    measures = ["statements", "branches", "functions", "lines"]
+
+    def row(name, entry, bold=""):
+        cells = " | ".join(f"{bold}{entry[measure]['pct']:.1f}%{bold}" for measure in measures)
+        return f"| {name} | {cells} |"
+
+    lines = ["| File | Statements | Branches | Functions | Lines |", "|---|---|---|---|---|"]
+    for name in sorted(key for key in summary if key != "total"):
+        # Keys start with the server's host and port; show the path only
+        lines.append(row(f"`{name.split('/', 1)[-1]}`", summary[name]))
+    lines.append(row("**All files**", summary["total"], bold="**"))
+    return lines
 
 
 def main():
-    app, junit_path, coverage_path = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.Path(sys.argv[3])
-    print(f"## {app} backend\n")
+    title, junit_path, coverage_path = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.Path(sys.argv[3])
+    print(f"## {title}\n")
     print("\n".join(tests_section(junit_path)))
     print("\n### Coverage\n")
     print("\n".join(coverage_section(coverage_path)))
