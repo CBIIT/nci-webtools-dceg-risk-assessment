@@ -5,3 +5,14 @@ test*.py
 src/node_modules/
 rat-commons
 .vscode/
+# The automated tests are tracked (the patterns above are for local scratch files)
+!tests/unit/test_*.py
+
+# Test output
+.pytest_cache/
+.coverage
+.coverage.*
+reports/
+__pycache__/
+.venv/
+node_modules/
