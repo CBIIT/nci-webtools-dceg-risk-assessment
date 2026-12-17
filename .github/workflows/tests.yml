@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         # One entry per app folder that has a pytest.ini
-        app: [bcrisktool, colorectalcancerrisk]
+        app: [bcrisktool, colorectalcancerrisk, melanomarisktool]
     defaults:
       run:
         working-directory: ${{ matrix.app }}
