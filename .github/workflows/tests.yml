@@ -74,7 +74,7 @@ jobs:
       fail-fast: false
       matrix:
         # One entry per app folder that has a playwright.config.js
-        app: [bcrisktool, colorectalcancerrisk]
+        app: [bcrisktool, colorectalcancerrisk, melanomarisktool]
     defaults:
       run:
         working-directory: ${{ matrix.app }}
