@@ -1,0 +1,6011 @@
+{
+ "source": "https://mrisktool.cancer.gov/calculate",
+ "recorded": "2026-12-17",
+ "site_version": {
+  "lastUpdated": "2026-11-02",
+  "version": "1.4.0"
+ },
+ "seed": 12185,
+ "cases": [
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.11,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "21",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "24",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "24",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "24",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.16,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "24",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "24",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "24",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "25",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "25",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "25",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "25",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "25",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "25",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.24,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.51,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.17,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.47,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.41,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.24,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "69",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.81,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 8
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "69",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.24,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 12
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.14,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 11
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.46,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 15
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.63,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.39,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.14,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "49",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.23,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "52",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.09,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 11
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "56",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "48",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.37,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "40",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.16,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "35",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.41,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 14
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "24",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.11,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "41",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "35",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "30",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "31",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.31,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "47",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.36,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "44",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.22,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "41",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "27",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "49",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "44",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.38,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "65",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 4.66,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 47
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "54",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "36",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "28",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.26,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "67",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.44,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.41,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "64",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.17,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "61",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.14,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "35",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.06,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 11
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "55",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.2,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.29,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "47",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "67",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "59",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.61,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 16
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "37",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.4,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "65",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.35,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "67",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "51",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.14,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "61",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.03,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 10
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "49",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.59,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "68",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.79,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 8
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "24",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.96,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 10
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "57",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.12,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "60",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.34,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.22,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.38,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "37",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.3,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "66",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.16,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "48",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.55,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "55",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 3.64,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 36
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.66,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 7
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "62",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "62",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "39",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.28,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "55",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 4.55,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 46
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "44",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.19,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.33,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.16,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "30",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "21",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.24,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "43",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.17,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "61",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "37",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "46",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "53",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.22,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "28",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "39",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "57",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "54",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "62",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.66,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 7
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "51",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.61,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.33,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "28",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.11,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "51",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "25",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.13,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "43",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.14,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "48",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "20",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 2.29,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 23
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "24",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "41",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.49,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "62",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.34,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "57",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.26,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.52,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "37",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.52,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "67",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.13,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.57,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.63,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "53",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "54",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "51",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.48,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.73,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 7
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "54",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.17,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "66",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.13,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "61",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.34,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "35",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "64",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 2.91,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 29
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "36",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "48",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "69",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.34,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "64",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "55",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.2,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 12
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "55",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "66",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.3,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 13
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "59",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "52",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.17,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 12
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "52",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.46,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "24",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.11,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "41",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "51",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.32,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "36",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.17,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.6,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "44",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.49,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "37",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "38",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "63",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.84,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 18
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "46",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.13,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.6,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "61",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.33,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "41",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.19,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "58",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.11,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "32",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.17,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "60",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.48,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "51",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.12,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "56",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.67,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 7
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "66",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.62,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "20",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.0,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "24",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "20",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.24,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "49",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.51,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "35",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.19,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "59",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.29,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "25",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.22,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "23",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "32",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "38",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "24",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.24,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "39",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.3,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "33",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.16,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "36",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "43",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.27,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "51",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "57",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.32,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "26",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.14,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "37",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.2,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "38",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "35",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "50",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.0,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 10
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "38",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "42",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "47",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.31,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "66",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.9,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 9
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "55",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.2,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 12
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "61",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "48",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "28",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.06,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "70",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.91,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 19
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "70",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.13,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "46",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.27,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "39",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "47",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.12,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "22",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.02,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "60",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "55",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.31,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 13
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "32",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.29,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "27",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "44",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.13,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 11
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "47",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.51,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "51",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.23,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "56",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.32,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.07,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.2,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "47",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.35,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "25",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.42,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "45",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.13,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "38",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.22,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "53",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.33,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "27",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.01,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "70",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.26,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "42",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.14,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "23",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "53",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.15,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "64",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "0",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.35,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "31",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "0",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.09,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "20",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.1,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "36",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.42,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "30",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.16,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "67",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.19,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "57",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.14,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "2",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.56,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 6
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "28",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "53",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "33",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "32",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.36,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "65",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.43,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "40",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.19,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "21",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "1",
+    "freckling": "1",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "36",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "1",
+    "freckling": "3",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.17,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "38",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.19,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "1",
+    "small-moles": "2",
+    "freckling": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.18,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "52",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "2",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.66,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 7
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "46",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "2",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.25,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 12
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "60",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "3",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.23,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 2
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "54",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "0",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "2",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 1.08,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 11
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "40",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "1",
+    "small-moles": "1",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.05,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "38",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "0",
+    "tan": "3",
+    "small-moles": "0",
+    "freckling": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.04,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "50",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "1",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.31,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "1",
+    "age": "47",
+    "region": "north",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "0",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "northern",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "29",
+    "region": "central",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "0",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "1",
+    "damage": "1"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.03,
+    "gender": "male",
+    "regionKey": "central",
+    "ratio": 0
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "49",
+    "region": "south",
+    "gender": "Male",
+    "complexion": "1",
+    "sunburn": "1",
+    "big-moles": "1",
+    "small-moles": "0",
+    "freckling": "2",
+    "damage": "0"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.37,
+    "gender": "male",
+    "regionKey": "southern",
+    "ratio": 4
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "64",
+    "region": "north",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "2",
+    "small-moles": "1",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.32,
+    "gender": "female",
+    "regionKey": "northern",
+    "ratio": 3
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "38",
+    "region": "central",
+    "gender": "Female",
+    "complexion": "2",
+    "tan": "3",
+    "small-moles": "2",
+    "freckling": "3"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.45,
+    "gender": "female",
+    "regionKey": "central",
+    "ratio": 5
+   }
+  },
+  {
+   "form": {
+    "race": "0",
+    "age": "68",
+    "region": "south",
+    "gender": "Female",
+    "complexion": "1",
+    "tan": "0",
+    "small-moles": "0",
+    "freckling": "2"
+   },
+   "status": 200,
+   "result": {
+    "risk": 0.08,
+    "gender": "female",
+    "regionKey": "southern",
+    "ratio": 1
+   }
+  }
+ ]
+}
