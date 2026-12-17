@@ -1,0 +1,67 @@
+name: Tests
+
+on:
+  pull_request:
+    # dev_* is listed so that a pull request stacked on another feature branch is tested too
+    branches: [dev, qa, 'dev_*']
+  push:
+    branches: [dev, qa]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: ${{ matrix.app }} backend
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        # One entry per app folder that has a pytest.ini
+        app: [bcrisktool]
+    defaults:
+      run:
+        working-directory: ${{ matrix.app }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          # The version the backend image runs (docker/backend.dockerfile)
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: ${{ matrix.app }}/server/requirements-test.txt
+
+      - name: Install test dependencies
+        run: python -m pip install -r server/requirements-test.txt
+
+      # Fails on a failing test or when coverage is under the limit in .coveragerc
+      - name: Run tests with coverage
+        run: >
+          python -m pytest
+          --junitxml=reports/junit.xml
+          --cov
+          --cov-report=term-missing
+          --cov-report=xml:reports/coverage.xml
+          --cov-report=html:reports/coverage-html
+
+      - name: Write summary
+        if: always()
+        run: python "$GITHUB_WORKSPACE/.github/scripts/backend_test_summary.py" "${{ matrix.app }}" reports/junit.xml reports/coverage.xml >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.app }}-backend-reports
+          path: ${{ matrix.app }}/reports/
+          if-no-files-found: warn
+          retention-days: 14
