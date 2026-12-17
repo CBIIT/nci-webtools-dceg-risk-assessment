@@ -159,6 +159,68 @@ test.describe('ethnicity and race', () => {
     await expectRadiosOff(page, 'family_count');
   });
 
+  // Closing a notice turns the whole form back on, then turns off again each
+  // question whose parent answer does not call for it.
+  for (const [label, value] of [['No', '1'], ["Doesn't know", '2']]) {
+    test(`the polyp question stays off after a notice when the exam answer is "${label}"`, async ({ page }) => {
+      await radio(page, 'exam', value).click();
+
+      await radio(page, 'hispanic', '0').click();
+      await acknowledgeRaceNotice(page);
+
+      await expectRadiosOff(page, 'polyp');
+    });
+  }
+
+  test('a woman\'s follow-up questions keep their state after a notice', async ({ page }) => {
+    await radio(page, 'hispanic', '1').click();
+    await radio(page, 'gender', 'Female').click();
+    await radio(page, 'period', '1').click();
+    await page.locator('#last_period').selectOption('1');
+
+    await radio(page, 'race', 'Asian').click();
+    await acknowledgeRaceNotice(page);
+
+    await expect(page.locator('#last_period')).toBeEnabled();
+    await expectRadiosOff(page, 'hormones');
+
+    await page.locator('#last_period').selectOption('2');
+    await radio(page, 'race', 'Black').click();
+    await acknowledgeRaceNotice(page);
+    await expectRadiosOff(page, 'hormones', false);
+
+    await radio(page, 'period', '0').click();
+    await radio(page, 'race', 'Asian').click();
+    await acknowledgeRaceNotice(page);
+    await expect(page.locator('#last_period')).toBeDisabled();
+    await expectRadiosOff(page, 'hormones');
+  });
+
+  test('a man\'s cigarette questions keep their state after a notice', async ({ page }) => {
+    await page.locator('#age').selectOption('60');
+    await radio(page, 'hispanic', '1').click();
+    await radio(page, 'gender', 'Male').click();
+    await radio(page, 'cigarettes', '1').click();
+
+    await radio(page, 'race', 'Black').click();
+    await acknowledgeRaceNotice(page);
+
+    await expect(page.locator('#firstYearSmoke')).toBeDisabled();
+    await expectRadiosOff(page, 'smoke_now');
+    await expect(page.locator('#cigarettes_num')).toBeDisabled();
+
+    await radio(page, 'cigarettes', '0').click();
+    await page.locator('#firstYearSmoke').selectOption('20');
+    await radio(page, 'smoke_now', '1').click();
+    await radio(page, 'race', 'Asian').click();
+    await acknowledgeRaceNotice(page);
+
+    await expect(page.locator('#firstYearSmoke')).toBeEnabled();
+    await expectRadiosOff(page, 'smoke_now', false);
+    await expect(page.locator('#cigarettes_num')).toBeEnabled();
+    await expect(page.locator('#smoke_quit')).toBeDisabled();
+  });
+
   test('the questions that were on stay on after a notice', async ({ page }) => {
     await page.locator('#veg_servings').selectOption('3.5');
     await page.locator('#vigorous_months').selectOption('4');
