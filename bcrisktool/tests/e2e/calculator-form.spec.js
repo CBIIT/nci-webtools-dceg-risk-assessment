@@ -207,11 +207,8 @@ test.describe('required answers', () => {
 });
 
 test.describe('eligibility stops', () => {
-  // After a stop, the question that caused it can be answered again with the
-  // mouse, but its options are still marked aria-disabled="true". Playwright
-  // will not click an element marked that way unless told to.
   function changeAnswer(page, name, value) {
-    return radio(page, name, value).click({ force: true });
+    return radio(page, name, value).click();
   }
 
   const stops = [
@@ -249,6 +246,12 @@ test.describe('eligibility stops', () => {
       // Only the question that caused the stop can be changed
       await expect(page.locator(stop.yesInput)).toBeEnabled();
       await expect(page.locator(stop.yesInput)).toBeChecked();
+      // and it is not announced as unavailable to screen readers
+      for (const option of await page.locator(`input[name="${stop.name}"] + [role=radio]`).all()) {
+        await expect(option).toHaveAttribute('aria-disabled', 'false');
+      }
+      await expect(page.locator(`#${stop.name}Label`)).toHaveAttribute('aria-disabled', 'false');
+      await expect(page.locator('#biopsyLabel')).toHaveAttribute('aria-disabled', 'true');
       await expect(page.locator('#age')).toBeDisabled();
       await expect(page.locator('#calculate')).toBeDisabled();
     });
