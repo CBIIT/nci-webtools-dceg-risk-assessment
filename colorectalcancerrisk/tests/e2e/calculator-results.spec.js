@@ -296,9 +296,7 @@ test.describe('printing', () => {
 });
 
 test.describe('when the server fails', () => {
-  // Recorded as the page behaves today: the shared script opens a "system
-  // error" message, but this page does not contain one, so nothing is shown.
-  test('the form stays as it was and no results are shown', async ({ page }) => {
+  test('an error message is shown and the form is still there', async ({ page }) => {
     await completeForm(page, MALE.form);
     await page.route('**/calculate', (route) =>
       route.fulfill({
@@ -310,9 +308,13 @@ test.describe('when the server fails', () => {
 
     await calculate(page);
 
-    await expect(page.locator('#systemError')).toHaveCount(0);
+    await expect(page.locator('#systemError')).toBeVisible();
+    await expect(page.locator('#systemError')).toContainText('Could not complete calculation.');
     await expect(page.locator('#results')).toBeHidden();
     await expect(page.locator('#main')).toBeVisible();
+
+    await page.locator('#okButtonAdminIssue').click();
+    await expect(page.locator('#systemError')).toBeHidden();
     await expect(page.locator('#age')).toHaveValue(MALE.form.age);
     await expect(page.locator('#calculate')).toBeEnabled();
   });
@@ -322,7 +324,9 @@ test.describe('when the server fails', () => {
     await page.route('**/calculate', (route) => route.abort(), { times: 1 });
 
     await calculate(page);
-    await expect(page.locator('#results')).toBeHidden();
+    await expect(page.locator('#systemError')).toBeVisible();
+    await page.locator('#okButtonAdminIssue').click();
+    await expect(page.locator('#systemError')).toBeHidden();
 
     await calculate(page);
     await expect(page.locator('#results')).toBeVisible();
