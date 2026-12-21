@@ -257,9 +257,14 @@ def test_a_risk_ending_in_5_is_not_always_rounded_the_same_way(female_form, age,
     assert (result["risk"], result["ratio"]) == (risk, per_thousand)
 
 
-def test_the_sex_passed_in_is_ignored_in_favour_of_the_form(male_form):
-    # The function works the sex out again from the form's "gender"
-    assert Tool.getAbsoluteRisk(male_form, 40, 1, 1) == Tool.getAbsoluteRisk(male_form, 40, 0, 1)
+def test_the_sex_passed_in_decides_which_answers_are_used(male_form, female_form):
+    both = {**male_form, **female_form}
+    as_man = json.loads(Tool.getAbsoluteRisk({**both, "gender": "Male"}, 40, 0, 1))
+    as_woman = json.loads(Tool.getAbsoluteRisk({**both, "gender": "Female"}, 40, 1, 1))
+
+    assert as_man["risk"] == risk_for({**male_form, "complexion": both["complexion"],
+                                       "small-moles": both["small-moles"], "freckling": both["freckling"]})["risk"]
+    assert as_woman["risk"] == risk_for(female_form)["risk"]
 
 
 def test_an_unknown_sex_cannot_be_calculated(female_form):
