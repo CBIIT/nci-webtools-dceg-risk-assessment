@@ -116,9 +116,12 @@ class MelanomaRiskAssessmentTool:
                 h12 = MratConstants.SEX[sex]*MratConstants.INCIDENCE[sex][ageIndex+1][region]
                 h22 = MratConstants.MORTALITY[sex][ageIndex+1]
                 risk += h12*r*math.exp((age-t2)*(h11*r+h21))*(1-math.exp((t1-age)*(h12*r+h22)))/(h12*r+h22)
-            risk = round(risk*10000)/100
+            # Whole hundredths of a percent, so that the figure per thousand is worked
+            # out without floating point and a half is always rounded up
+            hundredths = round(risk*10000)
+            risk = hundredths/100
             logging.debug("The calculated risk is " + str(risk))
-            ratio = round((risk * 0.01) * 1000)
+            ratio = (hundredths + 5) // 10
             regionKey = ""
             for key, value in list(MratConstants.RegionIndex.items()):
                 if value == region:
