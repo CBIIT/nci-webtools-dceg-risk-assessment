@@ -824,7 +824,7 @@ function disableFields(forceReset) {
         return ($(selector).length == 0) ? true : false;
     }
 
-    if (noValueForSelectBox($("#veg_servings") || forceReset)) {
+    if (noValueForSelectBox($("#veg_servings")) || forceReset) {
         disableSelectBox($("[for='veg_amount']"))
     }
 
