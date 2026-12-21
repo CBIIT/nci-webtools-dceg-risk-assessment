@@ -244,12 +244,30 @@ test.describe('leaving the results', () => {
     const sent = postedFields(request);
     expect(sent.gender).toBe('Female');
     expect(sent.period).toBe('0');
-    // Recorded as the page behaves today: the answer to the hidden cigarette
-    // question is still sent. The server does not use it for a woman.
-    expect(sent.cigarettes).toBe('1');
+    // The answers to the questions asked only of men are not sent
+    for (const name of ['cigarettes', 'smoke_age', 'smoke_now', 'smoke_quit', 'cigarettes_num']) {
+      expect(sent).not.toHaveProperty(name);
+    }
     const questions = (await tableRows(page)).map(([question]) => question);
     expect(questions.some((question) => question.includes('still have periods'))).toBe(true);
     expect(questions.some((question) => question.includes('100 or more cigarettes'))).toBe(false);
+  });
+
+  test('changing the sex from female to male leaves out the answers asked only of women', async ({ page }) => {
+    await showResults(page, FEMALE.form);
+    await page.locator('#returnToCalculateButton').click();
+
+    await radio(page, 'gender', 'Male').click();
+    await radio(page, 'cigarettes', '1').click();
+    const request = await calculate(page);
+    await expect(page.locator('#results')).toBeVisible();
+
+    const sent = postedFields(request);
+    expect(sent.gender).toBe('Male');
+    expect(sent.cigarettes).toBe('1');
+    for (const name of ['period', 'last_period', 'hormones']) {
+      expect(sent).not.toHaveProperty(name);
+    }
   });
 
   test('Start A New Assessment opens an empty form', async ({ page }) => {
