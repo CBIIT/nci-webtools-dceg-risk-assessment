@@ -803,6 +803,20 @@ function filterForInputParametersDisplay(element) {
     return result;
 }
 
+// Leaves out the answers to the questions that are only asked of the other sex. They stay in the
+// form when the sex is changed after they were answered.
+function ratSpecificFormData(userData) {
+    if (typeof userData.delete != 'function') return userData
+
+    var isFemale = $("[name='gender']:checked").val() == "Female"
+    var shown = isFemale ? ".female" : ".male"
+    var hidden = isFemale ? ".male" : ".female"
+    $(hidden).find("input[name], select[name]").each(function () {
+        if ($(this).closest(shown).length == 0) userData.delete(this.name)
+    })
+    return userData
+}
+
 // The purpose of this routine is to create an answer that is not based on radio buttons or the select box.  An
 // example would be the question about the feet/inches/pounds.
 function ratSpecificAnswer(element) {
