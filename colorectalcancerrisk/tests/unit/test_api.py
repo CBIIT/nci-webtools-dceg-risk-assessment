@@ -464,8 +464,19 @@ def test_the_error_is_logged_and_not_shown(client, male_form, caplog):
     assert "KeyError" not in text
 
 
-@pytest.mark.parametrize("method, path", [("get", "/calculate"), ("get", "/no-such-page"), ("post", "/api/ping")])
-def test_wrong_addresses_and_methods_also_get_the_general_error(client, method, path):
-    # The error handler covers every kind of error, including "not found" (404)
-    # and "method not allowed" (405), so those are answered with 500 as well.
-    assert_internal_error(getattr(client, method)(path))
+@pytest.mark.parametrize("method, path, status", [
+    ("get", "/calculate", 405),
+    ("get", "/no-such-page", 404),
+    ("post", "/api/ping", 405),
+])
+def test_wrong_addresses_and_methods_get_their_own_status(client, method, path, status, caplog):
+    with caplog.at_level(logging.ERROR, logger=ccrat.app.logger.name):
+        response = getattr(client, method)(path)
+
+    assert response.status_code == status
+    body = response.get_json()
+    assert body["success"] is False
+    assert body["errorType"] == "message"
+    assert body["message"]
+    # Not a fault of the server, so nothing is written to the error log
+    assert caplog.text == ""
