@@ -305,6 +305,8 @@ function enableMap() {
 
 /* Resets the form back to default look and values that it contains           */
 function resetForm() {
+	// Clear the "required" markings that Calculate put on unanswered questions
+	genericResetValidator()
 	genericResetForm()
 	enableMap();
 	enableSectionHeaders();
