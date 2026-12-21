@@ -37,13 +37,9 @@ async function chooseRace(page, form) {
   }
 }
 
-// Once any notice has been shown and closed, the page leaves aria-disabled="true"
-// on the height and weight boxes although they can be typed in again. The check
-// for that attribute is skipped here so the boxes are filled as a user fills them.
 async function typeNumber(page, selector, value) {
   const box = page.locator(selector);
-  await expect(box).toHaveJSProperty('disabled', false);
-  await box.fill(value, { force: true });
+  await box.fill(value);
   await box.blur();
 }
 

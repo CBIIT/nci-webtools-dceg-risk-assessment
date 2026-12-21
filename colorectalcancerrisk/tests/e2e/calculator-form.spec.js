@@ -26,10 +26,9 @@ async function expectRadiosOff(page, name, off = true) {
   }
 }
 
-// A height or weight box that can be typed in. The page leaves aria-disabled="true"
-// on these boxes after any notice, so the real "disabled" state is what is checked.
+// A height or weight box that can be typed in
 function expectBoxOn(page, selector) {
-  return expect(page.locator(selector)).toHaveJSProperty('disabled', false);
+  return expect(page.locator(selector)).toBeEnabled();
 }
 
 async function chooseSex(page, gender) {
@@ -277,19 +276,20 @@ test.describe('height and weight', () => {
     });
   }
 
-  test('the boxes are still marked aria-disabled after a notice has been closed', async ({ page }) => {
-    // Recorded as the page behaves today: the boxes can be typed in again, but
-    // the attribute that tells a screen reader they are off is not removed.
+  test('the boxes are not marked as unavailable after a notice has been closed', async ({ page }) => {
     await page.locator('#weight').fill('49');
     await page.locator('#weight').blur();
+    await expect(page.locator('#weightModal')).toBeVisible();
+    await expect(page.locator('#weight')).toHaveAttribute('aria-disabled', 'true');
     await page.locator('#weight-notice').click();
     await expect(page.locator('#weightModal')).toBeHidden();
 
     for (const id of ['#height_ft', '#height_in', '#weight']) {
       await expectBoxOn(page, id);
-      await expect(page.locator(id)).toHaveAttribute('aria-disabled', 'true');
+      await expect(page.locator(id)).not.toHaveAttribute('aria-disabled');
     }
-    await page.locator('#weight').fill('150', { force: true });
+    await expect(page.locator('#heightWeightLbsQuestion')).not.toHaveAttribute('aria-disabled', 'true');
+    await page.locator('#weight').fill('150');
     await expect(page.locator('#weight')).toHaveValue('150');
   });
 
@@ -553,7 +553,7 @@ test.describe('required answers', () => {
   test('a missing weight is marked and nothing is sent', async ({ page }) => {
     const posts = watchCalculations(page);
     await fillForm(page, FEMALE);
-    await page.locator('#weight').fill('', { force: true });
+    await page.locator('#weight').fill('');
 
     await page.locator('#calculate').click();
 
