@@ -453,19 +453,19 @@ test.describe('reset', () => {
     expect(await page.evaluate(() => window.scrollY)).toBe(0);
   });
 
-  test('leaves the required message of an unanswered question in place', async ({ page }) => {
-    // Recorded as the page behaves today: Reset does not clear the marking that
-    // Calculate put on an unanswered question. Answering the question clears it.
+  test('clears the required message of an unanswered question', async ({ page }) => {
     await page.locator('#calculate').click();
-    await expect(page.locator('#riskForm .borderError')).toHaveCount(1);
-
-    await page.locator('#reset').click();
-
     await expect(page.locator('#riskForm .borderError')).toHaveCount(1);
     await expect(page.locator('#riskForm [role=alert]')).toContainText(REQUIRED_MESSAGE);
 
-    await radio(page, 'race', '0').click();
-    await expect(page.locator('#riskForm .borderError [name="race"]')).toHaveCount(0);
+    await page.locator('#reset').click();
+
+    await expect(page.locator('#riskForm .borderError')).toHaveCount(0);
+    await expect(page.locator('#riskForm [role=alert]:visible')).toHaveCount(0);
+
+    // The marking comes back when Calculate is clicked on the empty form again
+    await page.locator('#calculate').click();
+    await expect(page.locator('#riskForm .borderError')).toHaveCount(1);
   });
 
   test('the form can be filled in again afterwards', async ({ page }) => {
