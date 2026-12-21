@@ -38,7 +38,7 @@ test.describe('Home page', () => {
     await page.locator('#main-nav').getByRole('link', { name: 'Risk Calculator' }).click();
     await expect(page).toHaveURL(/\/calculator\.html$/);
 
-    await page.locator('#toolTitle').getByRole('link', { name: 'Melanoma Risk Assessment Tool' }).click();
+    await page.locator('#toolHomeLink').click();
     await expect(page).toHaveURL(/\/index\.html$/);
   });
 
@@ -97,7 +97,7 @@ test.describe('About page', () => {
 
   test('the title in the header leads back to the Home page', async ({ page }) => {
     await page.goto('/about.html');
-    await page.locator('#toolTitle').getByRole('link', { name: 'Melanoma Risk Assessment Tool' }).click();
+    await page.locator('#toolHomeLink').click();
 
     await expect(page).toHaveURL(/\/index\.html$/);
   });
