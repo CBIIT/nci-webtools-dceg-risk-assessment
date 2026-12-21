@@ -1333,6 +1333,8 @@ function enableQuestionAndAnswers(divId) {
   $("#" + divId + " label").css("color", "#2E2E2E");
   $("#" + divId + " div").css("color", "#606060");
   $("#" + divId).find('[role=radio][aria-checked=true]:first').attr("tabindex","0");
+  // The question can be answered again, so screen readers must not announce it as unavailable
+  $("#" + divId).find("[role=radio], [class*='questions']").attr("aria-disabled", false);
 }
 
 ////////////////////////////////////////////////////////////////////////////////
