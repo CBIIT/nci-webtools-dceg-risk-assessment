@@ -353,6 +353,9 @@ function enableCRATGenericForm() {
     $("[class*='numberField']").prop("disabled", false)
     $("[class*='numberField']").next("span").css("color", "#2E2E2E")
 
+    $("[class*='numberField']").parent().parent().find("label").removeAttr("aria-disabled")
+    $("[class*='numberField']").removeAttr("aria-disabled")
+
     $("span:contains('in.')").removeAttr("aria-disabled")
     $("span:contains('ft.')").removeAttr("aria-disabled")
     $("span:contains('lbs.')").removeAttr("aria-disabled")
