@@ -594,7 +594,7 @@ test.describe('reset', () => {
     for (const id of ['#age', '#veg_servings', '#moderate_months', '#vigorous_months', '#height_ft', '#height_in', '#weight']) {
       await expect(page.locator(id)).toHaveValue('');
     }
-    for (const id of ['#moderate_hours', '#vigorous_hours']) {
+    for (const id of ['#veg_amount', '#moderate_hours', '#vigorous_hours']) {
       await expect(page.locator(id)).toBeDisabled();
     }
     await expectRadiosOff(page, 'polyp');
@@ -605,17 +605,16 @@ test.describe('reset', () => {
     expect(await page.evaluate(() => window.scrollY)).toBe(0);
   });
 
-  test('leaves the vegetable amount question on', async ({ page }) => {
-    // Recorded as the page behaves today: unlike the two activity questions, the
-    // amount question is not turned off by Reset when it was on before.
+  test('turns the vegetable amount question off', async ({ page }) => {
     await page.locator('#veg_servings').selectOption('3.5');
     await page.locator('#moderate_months').selectOption('3');
+    await expect(page.locator('#veg_amount')).toBeEnabled();
 
     await page.locator('#reset').click();
 
     await expect(page.locator('#veg_servings')).toHaveValue('');
     await expect(page.locator('#moderate_hours')).toBeDisabled();
-    await expect(page.locator('#veg_amount')).toBeEnabled();
+    await expect(page.locator('#veg_amount')).toBeDisabled();
   });
 
   test('turns the race question back on after a Hispanic answer', async ({ page }) => {
