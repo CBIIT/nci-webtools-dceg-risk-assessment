@@ -625,7 +625,7 @@
   <!-- connects to the back end and calculates some text and values and    -->
   <!-- returns the data.  This could mean connection to the internet is    -->
   <!-- down or there is a flaw in the code that needs to be debugged       -->
-  <div class="modal demo-dialog fade removeOutline" id="systemError" tabindex="-1" role="dialog" data-backdrop="false">
+  <div class="modal demo-dialog fade removeOutline" id="systemError" tabindex="-1" role="dialog" aria-labelledby="systemErrorTitle" data-backdrop="false">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-body">
@@ -636,12 +636,8 @@
                   <img class="imgsize center-block" src="rat-commons/images/stop.png" alt="stop-picture">
                 </div>
                 <div class="col-sm-10 information_text">
-                  <p>
-                    Could not complete calcuation.
-                  </p>
-                  <p>
-                    Please contact a system administrator to diagnose the problem.
-                  </p>
+                  <p id="systemErrorTitle"><strong>Risk calculation unavailable</strong></p>
+                  <p>The risk calculation service is temporarily unavailable. No risk result was produced. Your entries are still on this page. Please try again later.</p>
                 </div>
               </div>
               <div class="col-sm-12">
