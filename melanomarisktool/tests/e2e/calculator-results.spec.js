@@ -276,7 +276,8 @@ test.describe('when the server fails', () => {
     await calculate(page);
 
     await expect(page.locator('#systemError')).toBeVisible();
-    await expect(page.locator('#systemError')).toContainText('Could not complete calculation.');
+    await expect(page.locator('#systemError')).toContainText('Risk calculation unavailable');
+    await expect(page.locator('#systemError')).toContainText('Your entries are still on this page. Please try again later.');
     await expect(page.locator('#results')).toBeHidden();
     await expect(page.locator('#main')).toBeVisible();
 
