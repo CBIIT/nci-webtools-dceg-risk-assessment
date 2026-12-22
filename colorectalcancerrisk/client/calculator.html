@@ -1005,6 +1005,31 @@
   <!-- refactors into one modal.  I do not have the time      -->
   <!-- to research it.                                        -->
   <!-- ###################################################### -->
+  <div class="modal demo-dialog fade removeOutline" id="offlineError" tabindex="-1" role="dialog" aria-labelledby="offlineErrorTitle" data-backdrop="false">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-body">
+          <div class="container col-sm-12 dialog_text_content">
+            <div class="col-sm-12">
+              <div class="row">
+                <div class="col-sm-2">
+                  <img class="imgsize center-block" src="rat-commons/images/stop.png" alt="stop icon">
+                </div>
+                <div class="col-sm-10 information_text">
+                  <p id="offlineErrorTitle"><strong>No internet connection</strong></p>
+                  <p>You appear to be offline. Please check your connection and try again.</p>
+                </div>
+              </div>
+              <div class="col-sm-12">
+                <button id="okButtonOffline" class="center-block okButton" value="OK" data-dismiss="modal">OK</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="modal eligibility-dialog fade" id="weightModal" tabindex="-1" role="dialog" data-caller-name="" data-backdrop="false">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
