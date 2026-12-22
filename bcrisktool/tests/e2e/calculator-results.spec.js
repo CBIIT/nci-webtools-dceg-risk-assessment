@@ -275,6 +275,9 @@ test.describe('when the server fails', () => {
     await calculate(page);
 
     await expect(page.locator('#systemError')).toBeVisible();
+    await expect(page.locator('#systemError')).toContainText('Risk calculation unavailable');
+    await expect(page.locator('#systemError')).toContainText('Your entries are still on this page. Please try again later.');
+    await expect(page.locator('#offlineError')).toBeHidden();
     await expect(page.locator('#results')).toBeHidden();
     await expect(page.locator('#main')).toBeVisible();
 
@@ -284,14 +287,18 @@ test.describe('when the server fails', () => {
     await expect(page.locator('#calculate')).toBeEnabled();
   });
 
-  test('a calculation works again once the server recovers', async ({ page }) => {
+  test('a lost connection shows its own message, and a calculation works once it is back', async ({ page }) => {
     await completeForm(page, ANSWERS);
     await page.route('**/calculate', (route) => route.abort(), { times: 1 });
 
     await calculate(page);
-    await expect(page.locator('#systemError')).toBeVisible();
-    await page.locator('#okButtonAdminIssue').click();
+    await expect(page.locator('#offlineError')).toBeVisible();
+    await expect(page.locator('#offlineError')).toContainText('No internet connection');
+    await expect(page.locator('#offlineError')).toContainText('You appear to be offline. Please check your connection and try again.');
     await expect(page.locator('#systemError')).toBeHidden();
+    await expect(page.locator('#results')).toBeHidden();
+    await page.locator('#okButtonOffline').click();
+    await expect(page.locator('#offlineError')).toBeHidden();
 
     await calculate(page);
     await expect(page.locator('#results')).toBeVisible();
