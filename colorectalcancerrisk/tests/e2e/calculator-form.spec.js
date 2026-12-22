@@ -293,6 +293,19 @@ test.describe('height and weight', () => {
     await expect(page.locator('#weight')).toHaveValue('150');
   });
 
+  test('the three boxes are one group named by the visible question', async ({ page }) => {
+    const group = page.getByRole('group', { name: 'What is the patient\'s height and weight without shoes?' });
+    await expect(group).toHaveCount(1);
+    for (const id of ['#height_ft', '#height_in', '#weight']) {
+      await expect(group.locator(id)).toHaveCount(1);
+    }
+    await expect(group.locator('input')).toHaveCount(3);
+    // Each box keeps its own name
+    await expect(group.getByRole('spinbutton', { name: 'height feet' })).toHaveCount(1);
+    await expect(group.getByRole('spinbutton', { name: 'height inches' })).toHaveCount(1);
+    await expect(group.getByRole('spinbutton', { name: 'weight in pounds' })).toHaveCount(1);
+  });
+
   test('an empty box shows no notice', async ({ page }) => {
     await page.locator('#weight').focus();
     await page.locator('#weight').blur();
