@@ -154,7 +154,7 @@ This sends 300 calculation requests to the site named. It is the only part of th
 
 ### Coverage
 
-- **Python:** at least 80% of lines and branches, set in each app's `.coveragerc`. The pull request check fails below that.
+- **Python:** at least 80% as one combined figure for lines and branches taken together, set in each app's `.coveragerc`. The two are not checked separately, so one can be under 80% while the combined figure passes. The pull request check fails below the combined limit.
 - **JavaScript:** measured for the app's `specificRat.js` and the shared `rat-commons/js` files. At least 80% of statements must be covered; the pull request check fails below that. Branches, functions and lines are reported without a limit. Locally the limit is only a warning, since one test file is often run on its own; `E2E_ENFORCE_COVERAGE=1 npx playwright test` applies it.
 
 ### Results in GitHub
