@@ -3,7 +3,7 @@ name: Tests
 on:
   pull_request:
     # dev_* is listed so that a pull request stacked on another feature branch is tested too
-    branches: [dev, qa, 'dev_*']
+    branches: [dev, qa, master, 'dev_*']
   push:
     # master is listed so that the coverage dashboard gets its figure from the default branch
     branches: [dev, qa, master]
@@ -33,7 +33,19 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v7
 
+      # A branch from before the tests were added has nothing to run: the job passes without measuring
+      - name: Check for the test suite
+        id: suite
+        run: |
+          if [ -f pytest.ini ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            printf '## %s backend\n\nSkipped: this branch does not contain the test suite.\n' "${{ matrix.app }}" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Set up Python
+        if: steps.suite.outputs.configured == 'true'
         uses: actions/setup-python@v7
         with:
           # The version the backend image runs (docker/backend.dockerfile)
@@ -42,10 +54,12 @@ jobs:
           cache-dependency-path: ${{ matrix.app }}/server/requirements-test.txt
 
       - name: Install test dependencies
+        if: steps.suite.outputs.configured == 'true'
         run: python -m pip install -r server/requirements-test.txt
 
       # Fails on a failing test or when coverage is under the limit in .coveragerc
       - name: Run tests with coverage
+        if: steps.suite.outputs.configured == 'true'
         run: >
           python -m pytest
           --junitxml=reports/junit.xml
@@ -55,11 +69,11 @@ jobs:
           --cov-report=html:reports/coverage-html
 
       - name: Write summary
-        if: always()
+        if: always() && steps.suite.outputs.configured == 'true'
         run: python "$GITHUB_WORKSPACE/.github/scripts/test_summary.py" "${{ matrix.app }} backend" reports/junit.xml reports/coverage.xml >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload reports
-        if: always()
+        if: always() && steps.suite.outputs.configured == 'true'
         uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.app }}-backend-reports
@@ -83,8 +97,20 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v7
 
+      # A branch from before the tests were added has nothing to run: the job passes without measuring
+      - name: Check for the test suite
+        id: suite
+        run: |
+          if [ -f playwright.config.js ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            printf '## %s front end\n\nSkipped: this branch does not contain the test suite.\n' "${{ matrix.app }}" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       # The browser tests run against the app's own development server
       - name: Set up Python
+        if: steps.suite.outputs.configured == 'true'
         uses: actions/setup-python@v7
         with:
           python-version: "3.13"
@@ -92,9 +118,11 @@ jobs:
           cache-dependency-path: ${{ matrix.app }}/server/requirements-test.txt
 
       - name: Install the app's dependencies
+        if: steps.suite.outputs.configured == 'true'
         run: python -m pip install -r server/requirements-test.txt
 
       - name: Set up Node
+        if: steps.suite.outputs.configured == 'true'
         uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -102,21 +130,24 @@ jobs:
           cache-dependency-path: ${{ matrix.app }}/package-lock.json
 
       - name: Install test dependencies
+        if: steps.suite.outputs.configured == 'true'
         run: npm ci
 
       - name: Install Chromium
+        if: steps.suite.outputs.configured == 'true'
         run: npx playwright install --with-deps chromium
 
       - name: Run browser tests with coverage
+        if: steps.suite.outputs.configured == 'true'
         run: npx playwright test
 
       - name: Write summary
-        if: always()
+        if: always() && steps.suite.outputs.configured == 'true'
         run: python "$GITHUB_WORKSPACE/.github/scripts/test_summary.py" "${{ matrix.app }} front end" reports/e2e-junit.xml reports/e2e-coverage/coverage-summary.json >> "$GITHUB_STEP_SUMMARY"
 
       # The HTML report, the coverage report, and traces and screenshots of failed tests
       - name: Upload reports
-        if: always()
+        if: always() && steps.suite.outputs.configured == 'true'
         uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.app }}-frontend-reports
@@ -137,7 +168,21 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v7
 
+      # Without the tests there are no reports, so no figure is produced and nothing is published
+      - name: Check for the test suite
+        id: suite
+        run: |
+          configured=true
+          for app in bcrisktool colorectalcancerrisk melanomarisktool; do
+            [ -f "$app/pytest.ini" ] && [ -f "$app/playwright.config.js" ] || configured=false
+          done
+          echo "configured=$configured" >> "$GITHUB_OUTPUT"
+          if [ "$configured" = false ]; then
+            printf '## Line coverage for the repository\n\nSkipped: this branch does not contain the test suite.\n' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Download the test reports
+        if: steps.suite.outputs.configured == 'true'
         uses: actions/download-artifact@v8
         with:
           pattern: '*-reports'
@@ -146,13 +191,15 @@ jobs:
       # The same app list as the two test jobs above
       - name: Add up line coverage
         id: totals
+        if: steps.suite.outputs.configured == 'true'
         run: >
           python .github/scripts/coverage_totals.py artifacts "$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
           bcrisktool colorectalcancerrisk melanomarisktool
           >> "$GITHUB_STEP_SUMMARY"
 
-  # Sends the repository's figure to the shared coverage dashboard. It runs for the
-  # default branch only, and only once the dashboard variables are set for this repository.
+  # Sends the repository's figure to the shared coverage dashboard. It runs for the default
+  # branch, and for a run started by hand on dev, once the dashboard variables are set for
+  # this repository. The shared workflow and the dashboard's sign-in rule decide the same again.
   publish-dashboard:
     name: Publish coverage to dashboard Sheet
     needs: coverage-totals
@@ -160,7 +207,8 @@ jobs:
       ${{ needs.coverage-totals.result == 'success' && needs.coverage-totals.outputs.measured-at != '' &&
           vars.COVERAGE_SHEET_ID != '' &&
           (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
-          github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+          (github.ref == format('refs/heads/{0}', github.event.repository.default_branch) ||
+           (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/dev')) }}
     permissions:
       contents: read
       id-token: write
