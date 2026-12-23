@@ -9,7 +9,8 @@ Reads the reports the test jobs uploaded, one folder per artifact:
 
 Prints a Markdown summary and, when run in GitHub Actions, sets the job outputs
 covered-lines, total-lines and measured-at. A missing report is an error, so a
-partial total is never published.
+partial total is never published. A browser report with no lines in it is an error
+for the same reason.
 
 The scripts in rat-commons are loaded by every app, so each of their lines is
 counted once and is covered when any app's tests run it.
@@ -26,8 +27,12 @@ def python_lines(report):
 
 
 def javascript_lines(report, app, hits):
-    """Add the lines of one lcov file to hits: {(owner, file): {line: times run}}."""
+    """Add the lines of one lcov file to hits: {(owner, file): {line: times run}}.
+
+    Returns the number of line entries read, so that an empty report can be refused.
+    """
     current = None
+    entries = 0
     for raw in report.read_text().splitlines():
         if raw.startswith("SF:"):
             # The path starts with the test server's address, which differs per app
@@ -37,6 +42,8 @@ def javascript_lines(report, app, hits):
         elif raw.startswith("DA:") and current is not None:
             line, count = raw[3:].split(",")[:2]
             current[int(line)] = current.get(int(line), 0) + int(count)
+            entries += 1
+    return entries
 
 
 def main(folder, measured_at, apps):
@@ -50,7 +57,8 @@ def main(folder, measured_at, apps):
                 sys.exit(f"Missing coverage report: {report}")
         covered, total = python_lines(backend)
         rows.append((f"{app} Python", covered, total))
-        javascript_lines(frontend, app, hits)
+        if javascript_lines(frontend, app, hits) == 0:
+            sys.exit(f"No lines in coverage report: {frontend}")
 
     for (owner, name), lines in sorted(hits.items()):
         label = name if owner == "shared" else f"{owner} {name}"
