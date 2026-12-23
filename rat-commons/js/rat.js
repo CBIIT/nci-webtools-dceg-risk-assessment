@@ -85,12 +85,13 @@ function processSubmission(form){
     contentType: false,
     processData: false,
 	}).done(resultsDisplay)
-	.fail(function(xhr, ajaxOptions, thrownError) {
-		console.log("xhr = " + xhr.ressponseText)
-		console.log("ajaxOptions = " + ajaxOptions.toString())
-		console.log("thrownError = " + thrownError)
-		console.log("error");
-		$("#systemError").modal("show");
+	.fail(function(xhr, textStatus, thrownError) {
+		// Kept in the console for diagnosis; none of it is shown to the user
+		console.log("Calculation request failed: status = " + xhr.status + ", textStatus = " + textStatus +
+			", thrownError = " + thrownError + ", response = " + xhr.responseText);
+		// A status of 0 means no answer came back at all: the device is offline or the request never arrived
+		var offline = (navigator.onLine === false) || xhr.status === 0;
+		$(offline ? "#offlineError" : "#systemError").modal("show");
 	})
 	.always(function() {
 		$('html,body').scrollTop(0);
