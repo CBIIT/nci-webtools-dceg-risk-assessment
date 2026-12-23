@@ -359,11 +359,23 @@ test.describe('keyboard use of the radio groups', () => {
   });
 
   test('keys do nothing on a question that is off', async ({ page }) => {
-    await answerDemographics(page, 'Female');
+    // A question that is off is hidden and cannot take focus, so the key is sent straight to the answer
+    const pressSpaceOn = (locator) =>
+      locator.evaluate((element) => $(element).trigger($.Event('keydown', { which: 32, keyCode: 32 })));
     const first = page.locator('#sunburnYes + [role=radio]');
-    await first.evaluate((element) => element.focus());
-    await page.keyboard.press('Space');
+
+    await answerDemographics(page, 'Female');
+    await expect(page.locator('#sunburnYes')).toBeDisabled();
+    await pressSpaceOn(first);
+    await expect(first).not.toHaveAttribute('aria-checked', 'true');
     await expect(page.locator('#sunburnYes')).not.toBeChecked();
+
+    // The same key selects the answer once the question is on, so the check above is a real one
+    await radio(page, 'gender', 'Male').click();
+    await expect(page.locator('#sunburnYes')).toBeEnabled();
+    await pressSpaceOn(first);
+    await expect(first).toHaveAttribute('aria-checked', 'true');
+    await expect(page.locator('#sunburnYes')).toBeChecked();
   });
 });
 
