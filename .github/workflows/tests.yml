@@ -5,7 +5,8 @@ on:
     # dev_* is listed so that a pull request stacked on another feature branch is tested too
     branches: [dev, qa, 'dev_*']
   push:
-    branches: [dev, qa]
+    # master is listed so that the coverage dashboard gets its figure from the default branch
+    branches: [dev, qa, master]
   workflow_dispatch:
 
 permissions:
@@ -122,3 +123,51 @@ jobs:
           path: ${{ matrix.app }}/reports/
           if-no-files-found: warn
           retention-days: 14
+
+  coverage-totals:
+    name: Line coverage for the repository
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      covered-lines: ${{ steps.totals.outputs.covered-lines }}
+      total-lines: ${{ steps.totals.outputs.total-lines }}
+      measured-at: ${{ steps.totals.outputs.measured-at }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Download the test reports
+        uses: actions/download-artifact@v8
+        with:
+          pattern: '*-reports'
+          path: artifacts
+
+      # The same app list as the two test jobs above
+      - name: Add up line coverage
+        id: totals
+        run: >
+          python .github/scripts/coverage_totals.py artifacts "$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+          bcrisktool colorectalcancerrisk melanomarisktool
+          >> "$GITHUB_STEP_SUMMARY"
+
+  # Sends the repository's figure to the shared coverage dashboard. It runs for the
+  # default branch only, and only once the dashboard variables are set for this repository.
+  publish-dashboard:
+    name: Publish coverage to dashboard Sheet
+    needs: coverage-totals
+    if: >-
+      ${{ needs.coverage-totals.result == 'success' && needs.coverage-totals.outputs.measured-at != '' &&
+          vars.COVERAGE_SHEET_ID != '' &&
+          (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
+          github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    permissions:
+      contents: read
+      id-token: write
+    uses: CBIIT/nci-webtools-github-actions/.github/workflows/publish-coverage.yml@main
+    with:
+      covered-lines: ${{ needs.coverage-totals.outputs.covered-lines }}
+      total-lines: ${{ needs.coverage-totals.outputs.total-lines }}
+      measured-at: ${{ needs.coverage-totals.outputs.measured-at }}
+      program: DCEG
+      project: Risk Assessment Tools
