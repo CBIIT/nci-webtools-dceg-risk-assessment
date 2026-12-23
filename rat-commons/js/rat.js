@@ -71,6 +71,9 @@ function processSubmission(form){
 	// Determine how the parameters will be sent to the web tier
   var userData = (form.method == 'get') ? $(form).serialize() : new FormData(form);
 
+  // A tool can leave out answers to questions that are not shown to the patient
+  if ( typeof ratSpecificFormData == 'function' ) userData = ratSpecificFormData(userData)
+
 	convertQuestionAndAnswersToTableRows("riskForm", "InputParameters")
 
 	// Send the data to the web tier.

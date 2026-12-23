@@ -421,7 +421,7 @@
 
           <div class="spaceBetweenQuestions">
               <label id="heightWeightLbsQuestion" class="questions bold">What is the patient&apos;s height and weight without shoes?</label>
-              <div class="responseOptions spaceBetweenFirstQuestionAndResponse">
+              <div class="responseOptions spaceBetweenFirstQuestionAndResponse" role="group" aria-labelledby="heightWeightLbsQuestion">
                 <input id="height_ft" class="numberField" type="number" name="height_ft" min="3" max="8" aria-label="height feet" required tabindex="0" />
                 <span>
                   ft.
@@ -1107,6 +1107,32 @@
     </div>
   </div>
 
+
+  <!-- Shown when the calculation could not be completed, for example when the server cannot be reached -->
+  <div class="modal demo-dialog fade removeOutline" id="systemError" tabindex="-1" role="dialog" aria-labelledby="systemErrorTitle" data-backdrop="false">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-body">
+          <div class="container col-sm-12 dialog_text_content">
+            <div class="col-sm-12">
+              <div class="row">
+                <div class="col-sm-2">
+                  <img class="imgsize center-block" src="rat-commons/images/stop.png" alt="stop icon">
+                </div>
+                <div class="col-sm-10 information_text">
+                  <p id="systemErrorTitle"><strong>Risk calculation unavailable</strong></p>
+                  <p>The risk calculation service is temporarily unavailable. No risk result was produced. Your entries are still on this page. Please try again later.</p>
+                </div>
+              </div>
+              <div class="col-sm-12">
+                <button id="okButtonAdminIssue" class="center-block okButton" value="OK" data-dismiss="modal">OK</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="//static.cancer.gov/webanalytics/WA_RAT_PageLoad.js"></script>
   <script type="text/javascript">_satellite.pageBottom();</script>

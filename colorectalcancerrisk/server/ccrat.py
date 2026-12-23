@@ -3,6 +3,7 @@ import os
 from pprint import pformat
 from traceback import format_exc
 from flask import Flask, request, jsonify, send_from_directory, redirect
+from werkzeug.exceptions import HTTPException
 from CcratRunFunction import AbsRisk, AvgRisk
 
 app = Flask(__name__)
@@ -17,6 +18,16 @@ def numeric_dict(dictionary):
       value = float(value)
     obj[key] = value
   return obj
+
+
+@app.errorhandler(HTTPException)
+def http_error_handler(e):
+    """ Answer an unknown address or a wrong request method with its own status, as json """
+    return jsonify(
+      message=e.description,
+      errorType='message',
+      success=False
+    ), e.code
 
 
 @app.errorhandler(Exception)
