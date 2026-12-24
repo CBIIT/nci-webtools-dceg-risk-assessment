@@ -104,6 +104,7 @@ Automated tests live in each app's folder and run on every pull request (`.githu
 |---|---|---|
 | Breast Cancer (`bcrisktool`) | yes | yes |
 | Colorectal Cancer (`colorectalcancerrisk`) | yes | yes |
+| Melanoma (`melanomarisktool`) | yes | yes |
 
 Each app has two layers:
 
@@ -136,7 +137,7 @@ npx playwright test                           # run the tests; prints JavaScript
 npx playwright show-report reports/e2e-html   # open the report of the last run
 ```
 
-- The development server is started on a port of its own for each app (8129 for `bcrisktool`, 8179 for `colorectalcancerrisk`). Set `E2E_PORT` to use another port, and `E2E_SERVER_LOG=1` to see the server's log.
+- The development server is started on a port of its own for each app (8129 for `bcrisktool`, 8179 for `colorectalcancerrisk`, 8039 for `melanomarisktool`). Set `E2E_PORT` to use another port, and `E2E_SERVER_LOG=1` to see the server's log.
 - Reports are written to `reports/` (ignored by git): the HTML test report, the JavaScript coverage report (`reports/e2e-coverage/index.html`), and a screenshot and trace for each failed test.
 
 ### Reference results
@@ -151,7 +152,7 @@ cd bcrisktool    # or another app from the table above
 .venv/bin/python tests/tools/record_golden.py --base-url https://bcrisktool-qa.cancer.gov  # from another tier
 ```
 
-The production address is built into each app's script; for another tier give that app's address (for example `https://ccrisktool-qa.cancer.gov` for `colorectalcancerrisk`).
+The production address is built into each app's script; for another tier give that app's address (`https://ccrisktool-qa.cancer.gov` for `colorectalcancerrisk`, `https://mrisktool-qa.cancer.gov` for `melanomarisktool`).
 
 This sends 300 calculation requests to the site named. It is the only part of the test setup that contacts a deployed site.
 
