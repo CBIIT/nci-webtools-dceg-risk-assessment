@@ -1,6 +1,6 @@
 // How the calculator form behaves before anything is sent to the server.
 const { test, expect } = require('./support/fixtures');
-const { GOLDEN, radio, openCalculator, acknowledgeRaceNotice, typeNumber, fillForm } = require('./support/calculator');
+const { GOLDEN, radio, openCalculator, acknowledgeRaceNotice, typeNumber, fillForm, clickFormButton } = require('./support/calculator');
 
 const REQUIRED_MESSAGE = '* This is required';
 
@@ -518,7 +518,7 @@ test.describe('required answers', () => {
   test('Calculate on an empty form marks the first question and sends nothing', async ({ page }) => {
     const posts = watchCalculations(page);
 
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
 
     const alerts = page.locator('#riskForm [role=alert]');
     await expect(alerts).toHaveCount(1);
@@ -529,7 +529,7 @@ test.describe('required answers', () => {
   });
 
   test('answering the marked question clears its message', async ({ page }) => {
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
     await expect(page.locator('#riskForm .borderError')).toHaveCount(1);
 
     await radio(page, 'hispanic', '1').click();
@@ -549,7 +549,7 @@ test.describe('required answers', () => {
         const answer = await select.inputValue();
         await select.selectOption('');
 
-        await page.locator('#calculate').click();
+        await clickFormButton(page, '#calculate');
 
         const marked = page.locator('#riskForm .borderError');
         await expect(marked).toHaveCount(1);
@@ -568,7 +568,7 @@ test.describe('required answers', () => {
     await fillForm(page, FEMALE);
     await page.locator('#weight').fill('');
 
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
 
     await expect(page.locator('#riskForm .borderError #weight')).toBeAttached();
     await expect(page.locator('#riskForm .borderError [role=alert]')).toContainText(REQUIRED_MESSAGE);
@@ -579,7 +579,7 @@ test.describe('required answers', () => {
     const posts = watchCalculations(page);
     await fillForm(page, { ...MALE, smoke_age: undefined, smoke_now: undefined, smoke_quit: undefined, cigarettes_num: undefined });
 
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
 
     await expect(page.locator('#riskForm .borderError #firstYearSmoke')).toBeAttached();
     expect(posts).toEqual([]);
@@ -589,7 +589,7 @@ test.describe('required answers', () => {
     const posts = watchCalculations(page);
     await fillForm(page, { ...FEMALE, last_period: undefined, hormones: undefined });
 
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
 
     await expect(page.locator('#riskForm .borderError #last_period')).toBeAttached();
     expect(posts).toEqual([]);
@@ -600,7 +600,7 @@ test.describe('reset', () => {
   test('clears every answer and turns the dependent questions off', async ({ page }) => {
     await fillForm(page, MALE);
 
-    await page.locator('#reset').click();
+    await clickFormButton(page, '#reset');
 
     await expect(page.locator('#riskForm input[type=radio]:checked')).toHaveCount(0);
     await expect(page.locator('#riskForm [role=radio][aria-checked=true]')).toHaveCount(0);
@@ -623,7 +623,7 @@ test.describe('reset', () => {
     await page.locator('#moderate_months').selectOption('3');
     await expect(page.locator('#veg_amount')).toBeEnabled();
 
-    await page.locator('#reset').click();
+    await clickFormButton(page, '#reset');
 
     await expect(page.locator('#veg_servings')).toHaveValue('');
     await expect(page.locator('#moderate_hours')).toBeDisabled();
@@ -635,17 +635,17 @@ test.describe('reset', () => {
     await acknowledgeRaceNotice(page);
     await expectRadiosOff(page, 'race');
 
-    await page.locator('#reset').click();
+    await clickFormButton(page, '#reset');
 
     await expect(page.locator('#hispanicYes')).not.toBeChecked();
     await expect(page.locator('#WhiteRace')).toBeEnabled();
   });
 
   test('clears the required messages', async ({ page }) => {
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
     await expect(page.locator('#riskForm .borderError')).toHaveCount(1);
 
-    await page.locator('#reset').click();
+    await clickFormButton(page, '#reset');
 
     await expect(page.locator('#riskForm .borderError')).toHaveCount(0);
     await expect(page.locator('#riskForm [role=alert]:visible')).toHaveCount(0);

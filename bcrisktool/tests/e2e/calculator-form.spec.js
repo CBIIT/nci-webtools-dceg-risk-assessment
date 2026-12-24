@@ -1,6 +1,6 @@
 // How the calculator form behaves before anything is sent to the server.
 const { test, expect } = require('./support/fixtures');
-const { radio, openCalculator, answerEligibility, fillForm } = require('./support/calculator');
+const { radio, openCalculator, answerEligibility, fillForm, clickFormButton } = require('./support/calculator');
 
 const REQUIRED_MESSAGE = '* This is required';
 
@@ -145,7 +145,7 @@ test.describe('required answers', () => {
   test('Calculate on an empty form marks the first question and sends nothing', async ({ page }) => {
     const posts = await forbidCalculation(page);
 
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
 
     const alerts = page.locator('#riskForm [role=alert]');
     await expect(alerts).toHaveCount(1);
@@ -156,7 +156,7 @@ test.describe('required answers', () => {
   });
 
   test('answering the marked question clears its message', async ({ page }) => {
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
     await expect(page.locator('#questionAndAnswers1 [role=alert]')).toBeVisible();
 
     await radio(page, 'cancerAndRadiationHistory', '1').click();
@@ -180,7 +180,7 @@ test.describe('required answers', () => {
       ['childbirth_age', async () => page.locator('#childbirth_age').selectOption(ANSWERS.childbirth_age)],
     ];
     for (const [name, answer] of steps) {
-      await page.locator('#calculate').click();
+      await clickFormButton(page, '#calculate');
       const marked = page.locator('#riskForm .borderError');
       await expect(marked).toHaveCount(1);
       await expect(marked.locator(`[name="${name}"]`).first()).toBeAttached();
@@ -188,7 +188,7 @@ test.describe('required answers', () => {
       await answer();
     }
     // Only "relatives" is left
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
     await expect(page.locator('#riskForm .borderError [name="relatives"]').first()).toBeAttached();
     expect(posts).toEqual([]);
   });
@@ -198,7 +198,7 @@ test.describe('required answers', () => {
     await answerEligibility(page);
     await fillForm(page, { ...ANSWERS, race: 'Asian' });
 
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
 
     await expect(page.locator('#riskForm .borderError #sub_race')).toBeAttached();
     await expect(page.locator('#results')).toBeHidden();
@@ -300,7 +300,7 @@ test.describe('reset', () => {
     await answerEligibility(page);
     await fillForm(page, { ...ANSWERS, race: 'Asian', sub_race: 'Japanese', biopsy: '1', biopsy_result: '2', biopsy_ah: '.93' });
 
-    await page.locator('#reset').click();
+    await clickFormButton(page, '#reset');
 
     await expect(page.locator('#riskForm input[type=radio]:checked')).toHaveCount(0);
     await expect(page.locator('#riskForm [role=radio][aria-checked=true]')).toHaveCount(0);
@@ -314,10 +314,10 @@ test.describe('reset', () => {
   });
 
   test('clears the required messages', async ({ page }) => {
-    await page.locator('#calculate').click();
+    await clickFormButton(page, '#calculate');
     await expect(page.locator('#riskForm .borderError')).toHaveCount(1);
 
-    await page.locator('#reset').click();
+    await clickFormButton(page, '#reset');
 
     await expect(page.locator('#riskForm .borderError')).toHaveCount(0);
     await expect(page.locator('#riskForm [role=alert]:visible')).toHaveCount(0);
@@ -328,7 +328,7 @@ test.describe('reset', () => {
     await page.locator('#okButtonCancerHistory').click();
     await expect(page.locator('#age')).toBeDisabled();
 
-    await page.locator('#reset').click();
+    await clickFormButton(page, '#reset');
 
     await expect(page.locator('#age')).toBeEnabled();
     await expect(page.locator('#calculate')).toBeEnabled();

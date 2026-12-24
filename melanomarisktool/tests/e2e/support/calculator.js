@@ -47,11 +47,23 @@ async function fillForm(page, form) {
   }
 }
 
+// Scrolling down pins the step bar to the top of the window, and everything below it moves up
+// by the bar's height. Bring the button into view and wait for that move before clicking, so
+// the click lands on the button and not on where it used to be.
+async function clickFormButton(page, selector) {
+  const button = page.locator(selector);
+  await button.scrollIntoViewIfNeeded();
+  await page.waitForFunction(
+    () => window.scrollY === 0 || document.querySelector('#form-steps').classList.contains('fixed'),
+  );
+  await button.click();
+}
+
 // Click Calculate and hand back the request the browser sent
 async function calculate(page) {
   const [request] = await Promise.all([
     page.waitForRequest((candidate) => candidate.url().endsWith('/calculate') && candidate.method() === 'POST'),
-    page.locator('#calculate').click(),
+    clickFormButton(page, '#calculate'),
   ]);
   return request;
 }
@@ -77,5 +89,5 @@ function expectedSentence(result) {
 }
 
 module.exports = {
-  GOLDEN, radio, openCalculator, acknowledgeRaceNotice, chooseRace, fillForm, calculate, postedFields, expectedSentence,
+  GOLDEN, radio, openCalculator, acknowledgeRaceNotice, chooseRace, fillForm, clickFormButton, calculate, postedFields, expectedSentence,
 };
