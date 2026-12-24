@@ -625,7 +625,7 @@
   <!-- connects to the back end and calculates some text and values and    -->
   <!-- returns the data.  This could mean connection to the internet is    -->
   <!-- down or there is a flaw in the code that needs to be debugged       -->
-  <div class="modal demo-dialog fade removeOutline" id="systemError" tabindex="-1" role="dialog" data-backdrop="false">
+  <div class="modal demo-dialog fade removeOutline" id="systemError" tabindex="-1" role="dialog" aria-labelledby="systemErrorTitle" data-backdrop="false">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
         <div class="modal-body">
@@ -636,12 +636,8 @@
                   <img class="imgsize center-block" src="rat-commons/images/stop.png" alt="stop-picture">
                 </div>
                 <div class="col-sm-10 information_text">
-                  <p>
-                    Could not complete calcuation.
-                  </p>
-                  <p>
-                    Please contact a system administrator to diagnose the problem.
-                  </p>
+                  <p id="systemErrorTitle"><strong>Risk calculation unavailable</strong></p>
+                  <p>The risk calculation service is temporarily unavailable. No risk result was produced. Your entries are still on this page. Please try again later.</p>
                 </div>
               </div>
               <div class="col-sm-12">
@@ -663,6 +659,31 @@
   </div>  
   </footer>
   
+
+  <div class="modal demo-dialog fade removeOutline" id="offlineError" tabindex="-1" role="dialog" aria-labelledby="offlineErrorTitle" data-backdrop="false">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-body">
+          <div class="container col-sm-12 dialog_text_content">
+            <div class="col-sm-12">
+              <div class="row">
+                <div class="col-sm-2">
+                  <img class="imgsize center-block" src="rat-commons/images/stop.png" alt="stop icon">
+                </div>
+                <div class="col-sm-10 information_text">
+                  <p id="offlineErrorTitle"><strong>No internet connection</strong></p>
+                  <p>You appear to be offline. Please check your connection and try again.</p>
+                </div>
+              </div>
+              <div class="col-sm-12">
+                <button id="okButtonOffline" class="center-block okButton" value="OK" data-dismiss="modal">OK</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script language="JavaScript" type="text/javascript" src="//static.cancer.gov/webanalytics/WA_RAT_PageLoad.js"></script>
   <script type="text/javascript">_satellite.pageBottom();</script>

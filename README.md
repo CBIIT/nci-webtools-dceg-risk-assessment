@@ -95,3 +95,72 @@ BACKEND_CONTAINER_PORT=80
 ### Task Definition Cleanup
 
 Workflows automatically prune old task definition revisions, keeping only the 3 most recent versions to prevent accumulation.
+
+## Testing
+
+Automated tests live in each app's folder and run on every pull request (`.github/workflows/tests.yml`).
+
+| App | Backend tests | Browser tests |
+|---|---|---|
+| Breast Cancer (`bcrisktool`) | yes | yes |
+| Colorectal Cancer (`colorectalcancerrisk`) | yes | yes |
+| Melanoma (`melanomarisktool`) | yes | yes |
+
+Each app has two layers:
+
+- **Backend tests** (`tests/unit`, pytest): call the Flask app directly, with no server and no network.
+- **Browser tests** (`tests/e2e`, Playwright in Chromium): start the app's own development server and use the pages the way a person does. Requests to anything but that local server are blocked, so no analytics or outside site is contacted.
+
+### Running the backend tests
+
+Requires Python 3.13, the version the backend image runs.
+
+```bash
+cd bcrisktool    # or another app from the table above
+python3.13 -m venv .venv
+.venv/bin/python -m pip install -r server/requirements-test.txt
+
+.venv/bin/python -m pytest          # run the tests
+.venv/bin/python -m pytest --cov    # run them with coverage; fails under 80%
+```
+
+### Running the browser tests
+
+Requires Node 24 and the Python environment above (the tests start the app with it).
+
+```bash
+cd bcrisktool    # or another app from the table above
+npm ci
+npx playwright install chromium
+
+npx playwright test                           # run the tests; prints JavaScript coverage at the end
+npx playwright show-report reports/e2e-html   # open the report of the last run
+```
+
+- The development server is started on a port of its own for each app (8129 for `bcrisktool`, 8179 for `colorectalcancerrisk`, 8039 for `melanomarisktool`). Set `E2E_PORT` to use another port, and `E2E_SERVER_LOG=1` to see the server's log.
+- Reports are written to `reports/` (ignored by git): the HTML test report, the JavaScript coverage report (`reports/e2e-coverage/index.html`), and a screenshot and trace for each failed test.
+
+### Reference results
+
+Each app's `tests/fixtures/golden_calculate.json` holds 300 made-up forms with the results the production site returned for them. The backend tests replay every form against the local code and expect the same answers; the browser tests use some of them to check what the results page shows.
+
+Re-record the file only when a change to the results is intended and has been reviewed. The diff of the file then shows exactly which answers moved.
+
+```bash
+cd bcrisktool    # or another app from the table above
+.venv/bin/python tests/tools/record_golden.py                                              # from production
+.venv/bin/python tests/tools/record_golden.py --base-url https://bcrisktool-qa.cancer.gov  # from another tier
+```
+
+The production address is built into each app's script; for another tier give that app's address (`https://ccrisktool-qa.cancer.gov` for `colorectalcancerrisk`, `https://mrisktool-qa.cancer.gov` for `melanomarisktool`).
+
+This sends 300 calculation requests to the site named. It is the only part of the test setup that contacts a deployed site.
+
+### Coverage
+
+- **Python:** at least 80% as one combined figure for lines and branches taken together, set in each app's `.coveragerc`. The two are not checked separately, so one can be under 80% while the combined figure passes. The pull request check fails below the combined limit.
+- **JavaScript:** measured for the app's `specificRat.js` and the shared `rat-commons/js` files. At least 80% of statements must be covered; the pull request check fails below that. Branches, functions and lines are reported without a limit. Locally the limit is only a warning, since one test file is often run on its own; `E2E_ENFORCE_COVERAGE=1 npx playwright test` applies it.
+
+### Results in GitHub
+
+Each pull request gets one check per app and layer, for example "bcrisktool backend" and "bcrisktool front end". The run's Summary page shows the number of tests and the coverage per file, and the full reports can be downloaded from the run's Artifacts.

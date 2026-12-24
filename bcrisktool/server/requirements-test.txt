@@ -1,4 +1,17 @@
+# Test environment: the app's packages without mod_wsgi (which needs Apache
+# headers to build), plus the test tools. Keep the app pins identical to
+# requirements.txt; tests/unit/test_requirements.py checks this.
 flask==3.1.3
-pytest
-pytest-cov
-requests
+
+# Pinned transitive dependencies of flask (tested on Python 3.13)
+blinker==1.9.0
+click==8.5.1
+itsdangerous==2.2.0
+jinja2==3.1.6
+markupsafe==3.0.4
+werkzeug==3.1.9
+
+# Test tools
+pytest==9.2.0
+pytest-cov==7.1.0
+coverage==7.18.0
