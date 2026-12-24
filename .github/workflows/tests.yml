@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         # One entry per app folder that has a pytest.ini
-        app: [bcrisktool]
+        app: [bcrisktool, colorectalcancerrisk]
     defaults:
       run:
         working-directory: ${{ matrix.app }}
@@ -74,7 +74,7 @@ jobs:
       fail-fast: false
       matrix:
         # One entry per app folder that has a playwright.config.js
-        app: [bcrisktool]
+        app: [bcrisktool, colorectalcancerrisk]
     defaults:
       run:
         working-directory: ${{ matrix.app }}
