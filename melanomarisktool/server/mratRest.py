@@ -87,12 +87,6 @@ class MelanomaRiskAssessmentTool:
     @staticmethod
     def getAbsoluteRisk(parameters, age, sex, region):
         try:
-            sex = None
-            if parameters['gender'] == 'Male':
-                sex = 0
-            elif (parameters['gender'] == 'Female'):
-                sex = 1
-
             r = 1
             if sex == 0:
                 r *= MratConstants.SUNBURN[int(parameters['sunburn'] )]
@@ -121,9 +115,9 @@ class MelanomaRiskAssessmentTool:
             ratio = round((risk * 0.01) * 1000)
             regionKey = ""
             for key, value in list(MratConstants.RegionIndex.items()):
-                if value is region:
+                if value == region:
                     regionKey = key
-                    if value is not 1:
+                    if value != 1:
                         regionKey = regionKey + "ern"
 
             results={}
@@ -161,11 +155,6 @@ class MelanomaRiskAssessmentTool:
 
             return MelanomaRiskAssessmentTool.buildSuccess(message)
         except Exception as e:
-            exc_type, exc_obj, exc_tb = sys.exc_info()
-            fname = os.path.split(exc_tb.tb_frame.f_code.co_filename)[1]
-            print(("EXCEPTION------------------------------", e, exc_type, fname, exc_tb.tb_lineno))
-            return MelanomaRiskAssessmentTool.buildFailure("An internal error occurred while calculating risk. Please try again.")
-        except KeyError as e:
             exc_type, exc_obj, exc_tb = sys.exc_info()
             fname = os.path.split(exc_tb.tb_frame.f_code.co_filename)[1]
             print(("EXCEPTION------------------------------", e, exc_type, fname, exc_tb.tb_lineno))

@@ -79,9 +79,8 @@ def bcratRisk():
       errorObject['success'] = False
       return errorObject, 400
 
+    # The model itself merges two or more relatives with one for Asian and Hispanic patients
     firstDegRelatives = int(parameters['relatives'])
-    if parameters['race'] == "Asian" and firstDegRelatives > 0:
-      firstDegRelatives = 1
 
     risk = RiskCalculation("Absolute", race, age, min(age+5, 90), menarcheAge, numberOfBiopsies, firstLiveBirthAge, firstDegRelatives, rhyp)
     risk = round(risk*100, 1)

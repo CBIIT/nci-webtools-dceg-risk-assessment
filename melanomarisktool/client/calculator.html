@@ -53,7 +53,7 @@
       <img id="logo" src="rat-commons/images/nci-logo-full.svg" alt="go to cancer.gov">
     </a>
     <div id="toolTitle">
-      <a href="index.html">Melanoma Risk Assessment Tool</a>
+      <a id="toolHomeLink" href="index.html">Melanoma Risk Assessment Tool</a>
       <button class="navbar-toggle collapsed" type="button" aria-controls="main-nav"
               aria-expanded="false" data-toggle="collapse"
         onclick="toggle_menu()">
@@ -625,6 +625,32 @@
     </div>
   </div>
 
+  <!-- Shown when the calculation could not be completed, for example when the server cannot be reached -->
+  <div class="modal demo-dialog fade removeOutline" id="systemError" tabindex="-1" role="dialog" aria-labelledby="systemErrorTitle" data-backdrop="false">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-body">
+          <div class="container col-sm-12 dialog_text_content">
+            <div class="col-sm-12">
+              <div class="row">
+                <div class="col-sm-2">
+                  <img class="imgsize center-block" src="rat-commons/images/stop.png" alt="stop icon">
+                </div>
+                <div class="col-sm-10 information_text">
+                  <p id="systemErrorTitle"><strong>Risk calculation unavailable</strong></p>
+                  <p>The risk calculation service is temporarily unavailable. No risk result was produced. Your entries are still on this page. Please try again later.</p>
+                </div>
+              </div>
+              <div class="col-sm-12">
+                <button id="okButtonAdminIssue" class="center-block okButton" value="OK" data-dismiss="modal">OK</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="modal demo-dialog fade removeOutline" id="mapModal" tabindex="-1" role="dialog" data-backdrop="false">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
@@ -666,6 +692,31 @@
         <div class="modal-body">
           <div class="dialog_text_content dialog-image-div">
             <img id="image" class="img-responsive" alt="freckling picture"  role="img" aria-label="Image to visually show the patient an example of the answer">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal demo-dialog fade removeOutline" id="offlineError" tabindex="-1" role="dialog" aria-labelledby="offlineErrorTitle" data-backdrop="false">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-body">
+          <div class="container col-sm-12 dialog_text_content">
+            <div class="col-sm-12">
+              <div class="row">
+                <div class="col-sm-2">
+                  <img class="imgsize center-block" src="rat-commons/images/stop.png" alt="stop icon">
+                </div>
+                <div class="col-sm-10 information_text">
+                  <p id="offlineErrorTitle"><strong>No internet connection</strong></p>
+                  <p>You appear to be offline. Please check your connection and try again.</p>
+                </div>
+              </div>
+              <div class="col-sm-12">
+                <button id="okButtonOffline" class="center-block okButton" value="OK" data-dismiss="modal">OK</button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
