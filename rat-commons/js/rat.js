@@ -71,6 +71,9 @@ function processSubmission(form){
 	// Determine how the parameters will be sent to the web tier
   var userData = (form.method == 'get') ? $(form).serialize() : new FormData(form);
 
+  // A tool can leave out answers to questions that are not shown to the patient
+  if ( typeof ratSpecificFormData == 'function' ) userData = ratSpecificFormData(userData)
+
 	convertQuestionAndAnswersToTableRows("riskForm", "InputParameters")
 
 	// Send the data to the web tier.
@@ -82,12 +85,13 @@ function processSubmission(form){
     contentType: false,
     processData: false,
 	}).done(resultsDisplay)
-	.fail(function(xhr, ajaxOptions, thrownError) {
-		console.log("xhr = " + xhr.ressponseText)
-		console.log("ajaxOptions = " + ajaxOptions.toString())
-		console.log("thrownError = " + thrownError)
-		console.log("error");
-		$("#systemError").modal("show");
+	.fail(function(xhr, textStatus, thrownError) {
+		// Kept in the console for diagnosis; none of it is shown to the user
+		console.log("Calculation request failed: status = " + xhr.status + ", textStatus = " + textStatus +
+			", thrownError = " + thrownError + ", response = " + xhr.responseText);
+		// A status of 0 means no answer came back at all: the device is offline or the request never arrived
+		var offline = (navigator.onLine === false) || xhr.status === 0;
+		$(offline ? "#offlineError" : "#systemError").modal("show");
 	})
 	.always(function() {
 		$('html,body').scrollTop(0);
@@ -1333,6 +1337,8 @@ function enableQuestionAndAnswers(divId) {
   $("#" + divId + " label").css("color", "#2E2E2E");
   $("#" + divId + " div").css("color", "#606060");
   $("#" + divId).find('[role=radio][aria-checked=true]:first').attr("tabindex","0");
+  // The question can be answered again, so screen readers must not announce it as unavailable
+  $("#" + divId).find("[role=radio], [class*='questions']").attr("aria-disabled", false);
 }
 
 ////////////////////////////////////////////////////////////////////////////////

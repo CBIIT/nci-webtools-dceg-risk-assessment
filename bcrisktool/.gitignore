@@ -1,3 +1,11 @@
 *.pyc
 node_modules
 rat_commons
+
+# Test output
+.pytest_cache/
+.coverage
+.coverage.*
+reports/
+__pycache__/
+.venv/

@@ -1,0 +1,12 @@
+# Used when coverage is requested: python -m pytest --cov
+[run]
+source = server
+branch = True
+
+[report]
+fail_under = 80
+show_missing = True
+skip_covered = False
+exclude_also =
+    # Local development server; never runs in the container or in tests
+    if __name__ == .__main__.:

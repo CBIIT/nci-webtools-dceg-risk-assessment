@@ -79,9 +79,8 @@ def bcratRisk():
       errorObject['success'] = False
       return errorObject, 400
 
+    # The model itself merges two or more relatives with one for Asian and Hispanic patients
     firstDegRelatives = int(parameters['relatives'])
-    if parameters['race'] == "Asian" and firstDegRelatives > 0:
-      firstDegRelatives = 1
 
     risk = RiskCalculation("Absolute", race, age, min(age+5, 90), menarcheAge, numberOfBiopsies, firstLiveBirthAge, firstDegRelatives, rhyp)
     risk = round(risk*100, 1)
@@ -124,11 +123,11 @@ def bcratRisk():
       "message": json.dumps(results),
       "success": True,
     }
-  except Exception as e:
+  except Exception:
     app.logger.error(format_exc())
     return {
       "errorType": "message",
-      "message": str(e),
+      "message": "An internal error occurred while calculating risk. Please try again.",
       "success": False,
     }, 500
 

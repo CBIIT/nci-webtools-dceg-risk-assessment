@@ -3,6 +3,7 @@ import os
 from pprint import pformat
 from traceback import format_exc
 from flask import Flask, request, jsonify, send_from_directory, redirect
+from werkzeug.exceptions import HTTPException
 from CcratRunFunction import AbsRisk, AvgRisk
 
 app = Flask(__name__)
@@ -19,12 +20,22 @@ def numeric_dict(dictionary):
   return obj
 
 
+@app.errorhandler(HTTPException)
+def http_error_handler(e):
+    """ Answer an unknown address or a wrong request method with its own status, as json """
+    return jsonify(
+      message=e.description,
+      errorType='message',
+      success=False
+    ), e.code
+
+
 @app.errorhandler(Exception)
 def error_handler(e):
     """ Ensure errors are logged and returned as json """
     app.logger.error(format_exc())
     return jsonify(
-      message=str(e),
+      message="An internal error occurred while calculating risk. Please try again.",
       errorType='message',
       success=False
     ), 500

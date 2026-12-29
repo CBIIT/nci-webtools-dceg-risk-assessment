@@ -1,25 +1,33 @@
-FROM public.ecr.aws/amazonlinux/amazonlinux:2023
+# The minimal image uses microdnf, which does not need the system Python 3.9
+# that the full image's dnf depends on, so the image ships Python 3.13 only.
+FROM public.ecr.aws/amazonlinux/amazonlinux:2023-minimal
 
-RUN dnf -y update \
- && dnf -y install \
+RUN microdnf -y upgrade \
+ && microdnf -y install --setopt=install_weak_deps=0 \
     gcc-c++ \
     glibc-langpack-en \
     httpd-devel \
     libffi-devel \
     make \
     openssl-devel \
-    python3 \
-    python3-devel \    
-    python3-pip \
-    python3-setuptools \
-    python3-wheel \
- && dnf clean all
+    python3.13 \
+    python3.13-devel \
+    python3.13-pip \
+    shadow-utils \
+ && microdnf clean all
 
 RUN mkdir -p /app/server /app/client
 
 COPY colorectalcancerrisk/server/requirements.txt /app/server/requirements.txt
 
-RUN pip3 install -r /app/server/requirements.txt
+RUN python3.13 -m pip install --no-cache-dir --upgrade --ignore-installed pip wheel \
+ && python3.13 -m pip install --no-cache-dir -r /app/server/requirements.txt \
+ && python3.13 -m pip uninstall -y pip \
+ && microdnf -y remove python3.13-pip \
+ && microdnf clean all
+
+# Fail the build if anything pulled the system Python 3.9 back in
+RUN test ! -e /usr/bin/python3.9
 
 COPY colorectalcancerrisk/server /app/server
 
